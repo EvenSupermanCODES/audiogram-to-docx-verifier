@@ -1,0 +1,13 @@
+﻿{
+  "default_audiogram_720": {
+    "scan_fps": 5.0,
+    "heading_roi": [0.70, 0.98, 0.02, 0.98],
+    "anchor_roi": [0.40, 0.60, 0.05, 0.95],
+    "bright_pixel_thresh": 180,
+    "min_bright_pixels": 400,
+    "min_duration_sec": 0.4,
+    "change_diff_thresh": 18.0,
+    "ocr_upscale": 3,
+    "ocr_pad_px": 25
+  }
+}

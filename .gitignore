@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Inbox/
+Work/
+Output/
+*.mp4
+*.wav
+*.docx
+edits.json
+.DS_Store
