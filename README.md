@@ -142,3 +142,11 @@ Useful CLI flags: `--profile <name>` (custom ROI profile in `profiles.json`), `-
 * **Shared Text-Normalization Module:** Consolidate duplicated `NORMALIZE_MAP` and `FILLERS` constants from Stages 2b and 3 into a shared utility module.
 * **Optional FastAPI + Docker Wrapper:** Serve `review.html` over a lightweight FastAPI backend so human edits persist directly to `Work/<video>/edits.json` and trigger `--rebuild` in one click.
 * **Explicit CLI Paths & GPU Providers:** Replace the `Inbox/` relative path convention with `--work-dir` / `--output-dir` flags and add optional CUDA / DirectML execution providers for ONNX Runtime and `faster-whisper`.
+
+---
+
+## Contributing & License
+
+Released under the [MIT License](LICENSE). Feel free to fork it, adapt `profiles.json` for your own video layouts, or open an issue/PR if you spot a cleaner way to handle an edge case. If you build something cool with it, keeping the credit line is always appreciated -- or better yet, tinker around and share what you come up with.
+
+Code on.
